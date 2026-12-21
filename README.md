@@ -79,6 +79,7 @@ Maintained by the [RemoveBackgroundMusic.app](https://removebackgroundmusic.app/
 - **[FFmpeg](https://ffmpeg.org/)** — Essential open-source CLI tool for extracting audio tracks from video, remuxing cleaned audio back into MP4, and format conversion.
 - **[Audacity](https://www.audacityteam.org/)** — Free, cross-platform open-source audio editor and recorder.
 - **[Tenacity](https://github.com/tenacityteam/tenacity)** — Community-driven open-source audio editor forked from Audacity.
+- **[Producer MCP](https://github.com/AceDataCloud/ProducerMCP)** — Separates vocals and accompaniment or replaces a specified time range through a metered API.
 - **[SoX (Sound eXchange)](https://sourceforge.net/projects/sox/)** — Swiss Army knife command-line utility for audio processing, EQ, and batch conversion.
 - **[WaveSurfer.js](https://github.com/katspaugh/wavesurfer.js)** — Interactive customizable JavaScript audio waveform renderer built on Web Audio API.
 
